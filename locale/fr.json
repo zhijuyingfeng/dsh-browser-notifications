@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Notifications du navigateur",
+    "description": "Envoie une notification du navigateur lorsqu’une tâche se termine ou attend votre réponse ou votre autorisation ; cliquez sur la notification pour revenir à l’onglet DSH. Activez-la dans Paramètres → Général → Notifications. Nécessite l’autorisation de notifications du navigateur ; les notifications automatiques ne sont envoyées que lorsque l’onglet DSH n’a pas le focus, et uniquement tant que cet onglet reste ouvert."
+  }
+}

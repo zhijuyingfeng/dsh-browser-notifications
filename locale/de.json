@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Browserbenachrichtigungen",
+    "description": "Sendet eine Browserbenachrichtigung, wenn eine Aufgabe beendet ist oder Ihre Antwort oder Zustimmung benötigt wird; ein Klick kehrt zum DSH-Tab zurück. Aktivieren Sie sie unter Einstellungen → Allgemein → Benachrichtigungen. Erfordert die Benachrichtigungsberechtigung des Browsers; automatische Benachrichtigungen werden nur gesendet, solange der DSH-Tab nicht fokussiert ist, und der Tab geöffnet bleibt."
+  }
+}

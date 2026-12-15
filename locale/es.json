@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Notificaciones del navegador",
+    "description": "Envía una notificación del navegador cuando una tarea termina o necesita tu respuesta o aprobación; al hacer clic vuelves a la pestaña de DSH. Actívala en Configuración → General → Notificaciones. Requiere permiso de notificaciones del navegador; las notificaciones automáticas se envían solo mientras la pestaña de DSH no tiene el foco y la pestaña permanece abierta."
+  }
+}

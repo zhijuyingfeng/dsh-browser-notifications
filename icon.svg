@@ -1,0 +1,11 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dsh-browser-notifications-bell" x1="10" y1="8" x2="27" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7AB8F2" />
+      <stop offset="1" stop-color="#3F77D8" />
+    </linearGradient>
+  </defs>
+  <path d="M18 7.5C12.9 7.5 9.5 11 9.5 16V19.2C9.5 20.9 8.8 22.3 7.9 23.5C7.3 24.2 7.8 25.2 8.7 25.2H27.3C28.2 25.2 28.7 24.2 28.1 23.5C27.2 22.3 26.5 20.9 26.5 19.2V16C26.5 11 23.1 7.5 18 7.5Z" fill="url(#dsh-browser-notifications-bell)" />
+  <path d="M14.9 27.4C15.3 29 16.5 30 18 30C19.5 30 20.7 29 21.1 27.4" stroke="#3B6FD4" stroke-width="2.1" stroke-linecap="round" />
+  <circle cx="28.8" cy="10.3" r="2.4" fill="#4AA9F5" />
+</svg>

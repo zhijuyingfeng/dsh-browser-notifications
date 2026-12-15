@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Browser notifications",
+    "description": "Sends a browser notification when a task finishes or needs your answer or approval, and clicking it returns to the DSH tab. Enable it in Settings → General → Notifications. Requires browser notification permission; automatic notifications are sent only while this DSH tab is unfocused and the tab stays open."
+  }
+}

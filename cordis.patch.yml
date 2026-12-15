@@ -1,0 +1,4 @@
+- insert:
+    - id: browser-notifications
+      name: '@local/dsh-browser-notifications'
+      config: {}
