@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-browser-notifications",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Sends a browser notification when a task finishes or needs your answer or approval, and focuses the DSH tab when clicked.",
   "author": "zhijuyingfeng",

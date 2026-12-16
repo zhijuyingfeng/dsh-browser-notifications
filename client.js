@@ -299,10 +299,13 @@ window.__ModuleLoader__.load({
       })
     }
 
-    function showNotification({ tag, title, body }) {
+    function showNotification({ title, body }) {
       if (!canNotify()) return undefined
       try {
-        const notification = new window.Notification(title, { body, tag, renotify: true })
+        // Do not reuse a notification tag. Browsers treat a same-tag notification
+        // as an update to the existing one, and some (including Firefox on macOS)
+        // can play the alert sound without presenting a fresh banner.
+        const notification = new window.Notification(title, { body })
         notification.onclick = () => {
           notification.close()
           try {
@@ -372,7 +375,6 @@ window.__ModuleLoader__.load({
       if (pageIsFocused()) return
       const category = kind === "approval" ? "approval" : kind === "question" ? "question" : "generic"
       const notification = showNotification({
-        tag: `dsh-browser-notifications:pending:${sessionId}`,
         title: t(`notify.${category}.title`),
         body: t(`notify.${category}.body`, { title: sessionTitle(ctx, sessionId) }),
       })
@@ -392,7 +394,6 @@ window.__ModuleLoader__.load({
       if (summary?.origin === "subagent") return
       const category = failed ? "failed" : "finished"
       showNotification({
-        tag: `dsh-browser-notifications:task:${sessionId}`,
         title: t(`notify.${category}.title`),
         body: t(`notify.${category}.body`, { title: sessionTitle(ctx, sessionId) }),
       })
@@ -580,7 +581,6 @@ window.__ModuleLoader__.load({
       const sendTestNotification = React.useCallback(() => {
         if (!enabled) return
         showNotification({
-          tag: "dsh-browser-notifications:test",
           title: t("notify.test.title"),
           body: t("notify.test.body"),
         })
